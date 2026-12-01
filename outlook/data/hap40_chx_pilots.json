@@ -1,0 +1,343 @@
+{
+ "description": "Pilot cycloheximide chases of HAP40 in B1.21HAP40 cells (experiments 1 and 2 of the series), with HTT at its endogenous level (uninduced) or overexpressed (induced); one entry per Western blot lane. Experiments 3 and 4 of the same series are in hap40_chx_lanes.json.",
+ "series": "b121hap40_chx",
+ "cell_line": "B1.21HAP40",
+ "hap40": "HAP40-TwinStrep, stable",
+ "detection": "anti-Strep",
+ "inhibitor": "cycloheximide",
+ "conditions_note": "Same cycloheximide dose and HTT induction as experiments 3 and 4 (information of the author; the sheets record neither).",
+ "source": "unpublished pilot experiments of the series published in Huang et al. (2021) Neurobiol. Dis. 158:105476 (left out there); ImageJ densitometry sheets 20200227_Experiment_1.xlsx and 20200304_Experiment_2.xlsx",
+ "normalisation": "HAP40 signal / tubulin signal, divided by the mean of the 0 h lanes of the same experiment and induction state (as in hap40_chx_lanes.json).",
+ "check": "Every value recomputed from the signal columns; HAP40 / tubulin and the normalised value agree with the sheets' own columns (each under the sheet's rule: experiment 1 median, experiment 2 mean of the 0 h lanes) to 2e-16.",
+ "fields": {
+  "exp": "experiment (one Western blot)",
+  "lane": "lane number in the sheet",
+  "t": "time after CHX [h]",
+  "f": "normalised HAP40 signal",
+  "hap40": "HAP40 band intensity",
+  "loading": "tubulin band intensity"
+ },
+ "experiments": [
+  {
+   "id": "B121HAP40-1",
+   "date": "2020-02-27",
+   "times_h": [
+    0.0,
+    3.0
+   ],
+   "loading_control": "tubulin",
+   "note": "Pilot time course 0 / 3 h. Lane 12 (3 h, induced) is excluded in the sheet ('excluded due to tubulin'). The sheet normalises to the median of the 0 h lanes; here the mean is used, as for all other experiments."
+  },
+  {
+   "id": "B121HAP40-2",
+   "date": "2020-03-04",
+   "times_h": [
+    0.0,
+    1.0,
+    1.5,
+    2.0
+   ],
+   "loading_control": "tubulin",
+   "note": "Pilot time course 0 / 1 / 1.5 / 2 h. At endogenous HTT, lane 9 (1.5 h) and lanes 10-12 (2 h) carry no HAP40 signal ('NA' in the sheet; tubulin was measured), most likely because no band was left to quantify. They are left out; were they below detection, the decay at endogenous HTT would be even faster than modelled."
+  }
+ ],
+ "conditions": [
+  {
+   "id": "uninduced",
+   "label": "endogenous HTT",
+   "lanes": [
+    {
+     "exp": "B121HAP40-1",
+     "lane": 1,
+     "t": 0.0,
+     "f": 1.1111493553298373,
+     "hap40": 7043.489,
+     "loading": 16483.208
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 2,
+     "t": 0.0,
+     "f": 1.1139801816859491,
+     "hap40": 7669.418,
+     "loading": 17902.401
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 3,
+     "t": 0.0,
+     "f": 0.7748704629842135,
+     "hap40": 5956.539,
+     "loading": 19989.007
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 4,
+     "t": 3.0,
+     "f": 0.011842117556192877,
+     "hap40": 103.364,
+     "loading": 22696.886
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 5,
+     "t": 3.0,
+     "f": 0.019299137164224135,
+     "hap40": 179.778,
+     "loading": 24222.836
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 6,
+     "t": 3.0,
+     "f": 0.02892895216728477,
+     "hap40": 232.192,
+     "loading": 20870.886
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 1,
+     "t": 0.0,
+     "f": 1.0467143739077218,
+     "hap40": 35192.128,
+     "loading": 37687.241
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 2,
+     "t": 0.0,
+     "f": 0.9413860088380448,
+     "hap40": 23273.765,
+     "loading": 27712.513
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 3,
+     "t": 0.0,
+     "f": 1.0118996172542334,
+     "hap40": 25340.179,
+     "loading": 28070.442
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 4,
+     "t": 1.0,
+     "f": 0.13064183376022792,
+     "hap40": 3382.69,
+     "loading": 29023.978
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 5,
+     "t": 1.0,
+     "f": 0.017206774916559253,
+     "hap40": 468.021,
+     "loading": 30488.978
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 6,
+     "t": 1.0,
+     "f": 0.06005521460656705,
+     "hap40": 1733.234,
+     "loading": 32350.685
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 7,
+     "t": 1.5,
+     "f": 0.01565984918695849,
+     "hap40": 453.849,
+     "loading": 32486.342
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 8,
+     "t": 1.5,
+     "f": 0.10481069464041731,
+     "hap40": 3251.104,
+     "loading": 34769.806
+    }
+   ]
+  },
+  {
+   "id": "induced",
+   "label": "HTT overexpressed",
+   "lanes": [
+    {
+     "exp": "B121HAP40-1",
+     "lane": 7,
+     "t": 0.0,
+     "f": 0.82714571042232,
+     "hap40": 5376.004,
+     "loading": 19914.664
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 8,
+     "t": 0.0,
+     "f": 1.0712893041206661,
+     "hap40": 5333.711,
+     "loading": 15255.208
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 9,
+     "t": 0.0,
+     "f": 1.1015649854570138,
+     "hap40": 4374.296,
+     "loading": 12167.279
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 10,
+     "t": 3.0,
+     "f": 0.4157250306241224,
+     "hap40": 1564.255,
+     "loading": 11529.137
+    },
+    {
+     "exp": "B121HAP40-1",
+     "lane": 11,
+     "t": 3.0,
+     "f": 0.33066291788877106,
+     "hap40": 1365.426,
+     "loading": 12652.551
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 13,
+     "t": 0.0,
+     "f": 0.848112080522803,
+     "hap40": 17071.664,
+     "loading": 33599.818
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 14,
+     "t": 0.0,
+     "f": 1.373055639199338,
+     "hap40": 30856.505,
+     "loading": 37512.233
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 15,
+     "t": 0.0,
+     "f": 0.7788322802778589,
+     "hap40": 22805.413,
+     "loading": 48877.425
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 16,
+     "t": 1.0,
+     "f": 1.7752303409300996,
+     "hap40": 39182.91,
+     "loading": 36843.111
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 17,
+     "t": 1.0,
+     "f": 1.110358425604825,
+     "hap40": 32294.404,
+     "loading": 48548.789
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 18,
+     "t": 1.0,
+     "f": 1.2883273669165307,
+     "hap40": 37843.224,
+     "loading": 49031.617
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 19,
+     "t": 1.5,
+     "f": 1.1991538579102063,
+     "hap40": 31395.233,
+     "loading": 43702.182
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 20,
+     "t": 1.5,
+     "f": 2.4070781872360687,
+     "hap40": 38251.032,
+     "loading": 26525.726
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 21,
+     "t": 1.5,
+     "f": 1.769992086332403,
+     "hap40": 37364.96,
+     "loading": 35237.697
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 22,
+     "t": 2.0,
+     "f": 0.831656172293847,
+     "hap40": 22027.877,
+     "loading": 44212.304
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 23,
+     "t": 2.0,
+     "f": 1.2720673019264044,
+     "hap40": 35022.94,
+     "loading": 45957.546
+    },
+    {
+     "exp": "B121HAP40-2",
+     "lane": 24,
+     "t": 2.0,
+     "f": 0.8582260770747083,
+     "hap40": 14861.593,
+     "loading": 28905.333
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "exp": "B121HAP40-1",
+   "lane": 12,
+   "t": 3.0,
+   "condition": "induced",
+   "reason": "excluded in the sheet ('excluded due to tubulin')"
+  },
+  {
+   "exp": "B121HAP40-2",
+   "lane": 9,
+   "t": 1.5,
+   "condition": "uninduced",
+   "reason": "no HAP40 signal recorded ('NA' in the sheet)"
+  },
+  {
+   "exp": "B121HAP40-2",
+   "lane": 10,
+   "t": 2.0,
+   "condition": "uninduced",
+   "reason": "no HAP40 signal recorded ('NA' in the sheet)"
+  },
+  {
+   "exp": "B121HAP40-2",
+   "lane": 11,
+   "t": 2.0,
+   "condition": "uninduced",
+   "reason": "no HAP40 signal recorded ('NA' in the sheet)"
+  },
+  {
+   "exp": "B121HAP40-2",
+   "lane": 12,
+   "t": 2.0,
+   "condition": "uninduced",
+   "reason": "no HAP40 signal recorded ('NA' in the sheet)"
+  }
+ ]
+}

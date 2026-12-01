@@ -1,0 +1,550 @@
+{
+ "description": "Puromycin chases of HAP40 in B1.21 cells (endogenous HAP40), with HTT at its endogenous level (uninduced) or overexpressed (induced); one entry per Western blot lane.",
+ "series": "b121_puro",
+ "cell_line": "B1.21",
+ "hap40": "endogenous HAP40",
+ "detection": "anti-HAP40",
+ "inhibitor": "puromycin",
+ "dose": "5 µg/ml",
+ "times_h": [
+  0.0,
+  1.0,
+  2.0
+ ],
+ "source": "unpublished; ImageJ densitometry sheets 20200206_Results Experiments A-C.xlsx and 20200619_Results Experiment.xlsx (HAP40 omics repository, data/raw/hap40_stability/B1.21_puromycin)",
+ "caveat": "Left out of the HAP40 omics analysis: HAP40 barely fell at endogenous HTT, so puromycin probably did not block translation completely (translation block was verified with controls for cycloheximide only).",
+ "normalisation": "HAP40 signal / tubulin signal, divided by the mean of the 0 h lanes of the same experiment and induction state (as in hap40_chx_lanes.json).",
+ "check": "Every value recomputed from the signal columns; agrees with the sheets' own columns to 2e-16.",
+ "fields": {
+  "exp": "experiment (one Western blot)",
+  "lane": "lane number in the sheet",
+  "t": "time after puromycin [h]",
+  "f": "normalised HAP40 signal",
+  "hap40": "HAP40 band intensity",
+  "loading": "tubulin band intensity"
+ },
+ "experiments": [
+  {
+   "id": "PURO-A",
+   "date": "2020-02-06",
+   "lanes_per_time_point": 2,
+   "loading_control": "tubulin",
+   "note": "Blot image of 2020-02-06."
+  },
+  {
+   "id": "PURO-B",
+   "date": "2020-02-06",
+   "lanes_per_time_point": 2,
+   "loading_control": "tubulin",
+   "note": "Uninduced and induced lanes quantified on different images (2020-02-06 and 2020-02-04)."
+  },
+  {
+   "id": "PURO-C",
+   "date": "2020-02-06",
+   "lanes_per_time_point": 2,
+   "loading_control": "tubulin",
+   "note": "Blot image of 2020-02-04. The sheet's summary table averages the wrong cells for the 2 h uninduced value of this experiment (G30:G31, experiment B induced, instead of G39:G40); the lane values are unaffected."
+  },
+  {
+   "id": "PURO-F",
+   "date": "2020-06-19",
+   "lanes_per_time_point": 4,
+   "loading_control": "tubulin",
+   "note": "The sheet labels it 'Experiment A'; experiment F after the file and the repository README. A second quantification (combined.xlsx) is not used."
+  }
+ ],
+ "conditions": [
+  {
+   "id": "uninduced",
+   "label": "endogenous HTT",
+   "lanes": [
+    {
+     "exp": "PURO-A",
+     "lane": 1,
+     "t": 0.0,
+     "f": 0.8687444368373055,
+     "hap40": 11689.338,
+     "loading": 14308.581
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 2,
+     "t": 0.0,
+     "f": 1.1312555631626944,
+     "hap40": 12343.066,
+     "loading": 11602.752
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 3,
+     "t": 1.0,
+     "f": 0.5655009076314502,
+     "hap40": 8187.681,
+     "loading": 15396.652
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 4,
+     "t": 1.0,
+     "f": 0.46327941440547665,
+     "hap40": 7999.045,
+     "loading": 18360.894
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 5,
+     "t": 2.0,
+     "f": 0.6095172716387927,
+     "hap40": 9704.773,
+     "loading": 16931.602
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 6,
+     "t": 2.0,
+     "f": 0.5882610883479514,
+     "hap40": 8931.945,
+     "loading": 16146.359
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 1,
+     "t": 0.0,
+     "f": 0.8053668975965993,
+     "hap40": 8792.853,
+     "loading": 16589.794
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 2,
+     "t": 0.0,
+     "f": 1.194633102403401,
+     "hap40": 12089.56,
+     "loading": 15377.329
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 3,
+     "t": 1.0,
+     "f": 0.9663914535279627,
+     "hap40": 9539.267,
+     "loading": 14999.158
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 4,
+     "t": 1.0,
+     "f": 0.9316888877992517,
+     "hap40": 9910.782,
+     "loading": 16163.744
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 5,
+     "t": 2.0,
+     "f": 0.7145704861530159,
+     "hap40": 8781.832,
+     "loading": 18674.329
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 6,
+     "t": 2.0,
+     "f": 0.5773657784754026,
+     "hap40": 7289.953,
+     "loading": 19185.744
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 1,
+     "t": 0.0,
+     "f": 0.9110340217552123,
+     "hap40": 12560.966,
+     "loading": 14479.258
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 2,
+     "t": 0.0,
+     "f": 1.0889659782447876,
+     "hap40": 17109.785,
+     "loading": 16500.158
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 3,
+     "t": 1.0,
+     "f": 0.7070710847695462,
+     "hap40": 11702.329,
+     "loading": 17380.693
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 4,
+     "t": 1.0,
+     "f": 0.7629660958385504,
+     "hap40": 14874.593,
+     "loading": 20473.765
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 5,
+     "t": 2.0,
+     "f": 0.4557887581812138,
+     "hap40": 9827.48,
+     "loading": 22643.128
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 6,
+     "t": 2.0,
+     "f": 1.0251330577266182,
+     "hap40": 18630.986,
+     "loading": 19085.936
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 1,
+     "t": 0.0,
+     "f": 1.5149214387078944,
+     "hap40": 15110.936,
+     "loading": 18840.128
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 2,
+     "t": 0.0,
+     "f": 0.8674385046703156,
+     "hap40": 13008.329,
+     "loading": 28324.706
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 3,
+     "t": 0.0,
+     "f": 0.7793356864260139,
+     "hap40": 11160.865,
+     "loading": 27049.291
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 4,
+     "t": 0.0,
+     "f": 0.8383043701957762,
+     "hap40": 11484.794,
+     "loading": 25876.413
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 5,
+     "t": 1.0,
+     "f": 0.6758274245583026,
+     "hap40": 9989.844,
+     "loading": 27919.362
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 6,
+     "t": 1.0,
+     "f": 1.2377437419718296,
+     "hap40": 18067.078,
+     "loading": 27570.191
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 7,
+     "t": 1.0,
+     "f": 1.2478276391858054,
+     "hap40": 15562.371,
+     "loading": 23556.12
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 8,
+     "t": 1.0,
+     "f": 1.1696112419325317,
+     "hap40": 14416.886,
+     "loading": 23281.584
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 9,
+     "t": 2.0,
+     "f": 1.2104190407637851,
+     "hap40": 19132.149,
+     "loading": 29854.555
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 10,
+     "t": 2.0,
+     "f": 1.1697515291187932,
+     "hap40": 16922.321,
+     "loading": 27324.291
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 11,
+     "t": 2.0,
+     "f": 0.7309143109918539,
+     "hap40": 10785.865,
+     "loading": 27872.191
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 12,
+     "t": 2.0,
+     "f": 0.810792930639759,
+     "hap40": 11491.087,
+     "loading": 26769.099
+    }
+   ]
+  },
+  {
+   "id": "induced",
+   "label": "HTT overexpressed",
+   "lanes": [
+    {
+     "exp": "PURO-A",
+     "lane": 7,
+     "t": 0.0,
+     "f": 0.9404541246857393,
+     "hap40": 18139.593,
+     "loading": 17345.894
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 8,
+     "t": 0.0,
+     "f": 1.0595458753142606,
+     "hap40": 17518.836,
+     "loading": 14869.359
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 9,
+     "t": 1.0,
+     "f": 0.7986649830624127,
+     "hap40": 12543.037,
+     "loading": 14123.581
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 10,
+     "t": 1.0,
+     "f": 0.8164762873482708,
+     "hap40": 14444.865,
+     "loading": 15910.238
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 11,
+     "t": 2.0,
+     "f": 0.692058106085673,
+     "hap40": 11767.794,
+     "loading": 15291.823
+    },
+    {
+     "exp": "PURO-A",
+     "lane": 12,
+     "t": 2.0,
+     "f": 0.8631132318587097,
+     "hap40": 12943.551,
+     "loading": 13486.288
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 7,
+     "t": 0.0,
+     "f": 0.9156331935086874,
+     "hap40": 8494.347,
+     "loading": 18049.279
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 8,
+     "t": 0.0,
+     "f": 1.0843668064913126,
+     "hap40": 11133.439,
+     "loading": 19975.815
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 9,
+     "t": 1.0,
+     "f": 0.937891465836498,
+     "hap40": 9149.095,
+     "loading": 18979.158
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 10,
+     "t": 1.0,
+     "f": 0.7478483890281551,
+     "hap40": 7940.589,
+     "loading": 20658.108
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 11,
+     "t": 2.0,
+     "f": 0.7701789349089769,
+     "hap40": 7442.439,
+     "loading": 18800.744
+    },
+    {
+     "exp": "PURO-B",
+     "lane": 12,
+     "t": 2.0,
+     "f": 1.2430030733526765,
+     "hap40": 8608.045,
+     "loading": 13473.602
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 7,
+     "t": 0.0,
+     "f": 0.5076284297170035,
+     "hap40": 6959.589,
+     "loading": 24046.007
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 8,
+     "t": 0.0,
+     "f": 1.4923715702829967,
+     "hap40": 15187.359,
+     "loading": 17848.865
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 9,
+     "t": 1.0,
+     "f": 1.001351883730137,
+     "hap40": 10127.518,
+     "loading": 17738.693
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 10,
+     "t": 1.0,
+     "f": 1.424247545423906,
+     "hap40": 12324.439,
+     "loading": 15177.037
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 11,
+     "t": 2.0,
+     "f": 1.086023343055507,
+     "hap40": 10846.953,
+     "loading": 17517.572
+    },
+    {
+     "exp": "PURO-C",
+     "lane": 12,
+     "t": 2.0,
+     "f": 0.9829880160423299,
+     "hap40": 9331.903,
+     "loading": 16650.501
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 13,
+     "t": 0.0,
+     "f": 1.1492292903527266,
+     "hap40": 13531.874,
+     "loading": 16086.936
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 14,
+     "t": 0.0,
+     "f": 1.0231295693778708,
+     "hap40": 14001.53,
+     "loading": 18696.785
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 15,
+     "t": 0.0,
+     "f": 1.1357778681333075,
+     "hap40": 16065.48,
+     "loading": 19325.128
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 16,
+     "t": 0.0,
+     "f": 0.6918632721360953,
+     "hap40": 10945.631,
+     "loading": 21614.371
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 17,
+     "t": 1.0,
+     "f": 0.7613931684204515,
+     "hap40": 10715.823,
+     "loading": 19228.2
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 18,
+     "t": 1.0,
+     "f": 0.8212968769346805,
+     "hap40": 11808.702,
+     "loading": 19643.735
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 19,
+     "t": 1.0,
+     "f": 0.6479064523345519,
+     "hap40": 9484.338,
+     "loading": 19999.392
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 20,
+     "t": 1.0,
+     "f": 0.8940986701453596,
+     "hap40": 11623.116,
+     "loading": 17760.664
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 21,
+     "t": 2.0,
+     "f": 0.8492807872274102,
+     "hap40": 12739.409,
+     "loading": 20493.685
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 22,
+     "t": 2.0,
+     "f": 0.6372131102535271,
+     "hap40": 10619.631,
+     "loading": 22769.149
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 23,
+     "t": 2.0,
+     "f": 0.6672510161055502,
+     "hap40": 8408.681,
+     "loading": 17217.128
+    },
+    {
+     "exp": "PURO-F",
+     "lane": 24,
+     "t": 2.0,
+     "f": 1.0427360263827568,
+     "hap40": 14230.288,
+     "loading": 18644.957
+    }
+   ]
+  }
+ ]
+}
